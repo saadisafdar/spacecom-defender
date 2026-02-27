@@ -638,6 +638,8 @@ def main():
 if __name__ == "__main__":
     # Create necessary directories
     import os
+import utils.transport
+import utils.session
     os.makedirs('data', exist_ok=True)
     os.makedirs('core', exist_ok=True)
     
